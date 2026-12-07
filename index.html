@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OS3 AI Developer Assignment | Kunal Nandiwadekar</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+}
+header {
+    text-align: center;
+    padding: 65px 20px 35px;
+}
+header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+header p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+.card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+}
+.tag {
+    color: #60a5fa;
+    font-size: 14px;
+    font-weight: bold;
+}
+.card h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.description {
+    color: #cbd5e1;
+    line-height: 1.7;
+    flex-grow: 1;
+}
+.tech {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+.btn {
+    display: block;
+    padding: 13px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.primary {
+    background: #2563eb;
+    color: white;
+}
+.secondary {
+    border: 1px solid #475569;
+    color: #e2e8f0;
+}
+.btn:hover {
+    opacity: 0.85;
+}
+footer {
+    text-align: center;
+    color: #94a3b8;
+    padding: 35px 20px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>OS3 AI Developer Assignment</h1>
+    <p>Developed by Kunal Nandiwadekar</p>
+    <p>Three AI Applications · Live Demonstrations · Source Code</p>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <span class="tag">SET A | TASK ID: L1-01</span>
+        <h2>🤖 IntelliChat AI</h2>
+        <h3>LangChain-Based Chatbot</h3>
+
+        <p class="description">
+            A conversational AI assistant with multi-turn
+            conversation memory, prompt templates and
+            intelligent response generation.
+        </p>
+
+        <p class="tech">
+            Python · LangChain · Groq · Streamlit
+        </p>
+
+        <a class="btn primary"
+           href="https://kunal-intellichat.streamlit.app/"
+           target="_blank" rel="noopener noreferrer">
+            Launch Live Demo
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/kunalnandiwadekar/L1-01-IntelliChat"
+           target="_blank" rel="noopener noreferrer">
+            View Source Code
+        </a>
+    </section>
+
+    <section class="card">
+        <span class="tag">SET B | TASK ID: L2-01</span>
+        <h2>📚 IntelliDocs AI</h2>
+        <h3>RAG Chatbot</h3>
+
+        <p class="description">
+            A document intelligence assistant using
+            Retrieval-Augmented Generation, vector search
+            and context-aware responses with sources.
+        </p>
+
+        <p class="tech">
+            Python · LangChain · ChromaDB · FastEmbed · Groq
+        </p>
+
+        <a class="btn primary"
+           href="https://kunal-intellidocs.streamlit.app/"
+           target="_blank" rel="noopener noreferrer">
+            Launch Live Demo
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/kunalnandiwadekar/L2-01-IntelliDocs-AI"
+           target="_blank" rel="noopener noreferrer">
+            View Source Code
+        </a>
+    </section>
+
+    <section class="card">
+        <span class="tag">SET C | TASK ID: L3-02</span>
+        <h2>🚀 IntelliDesk AI</h2>
+        <h3>End-to-End AI Application</h3>
+
+        <p class="description">
+            An AI-powered business assistant for email
+            generation, text summarization, action item
+            extraction and task history management.
+        </p>
+
+        <p class="tech">
+            Python · FastAPI · Streamlit · SQLite · Groq
+        </p>
+
+        <a class="btn primary"
+           href="https://kunal-intellidesk.streamlit.app/"
+           target="_blank" rel="noopener noreferrer">
+            Launch Live Demo
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/kunalnandiwadekar/L3-02-IntelliDesk-AI"
+           target="_blank" rel="noopener noreferrer">
+            View Source Code
+        </a>
+
+        <a class="btn secondary"
+           href="https://kunal-intellidesk-api.onrender.com/docs"
+           target="_blank" rel="noopener noreferrer">
+            API Documentation
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    AI Developer Assignment | OS3 Infotech<br>
+    Developed by Kunal Nandiwadekar<br>
+    Initial loading may take longer due to free cloud hosting.
+    <br>Use fictional data only when testing the applications.
+</footer>
+
+</body>
+</html>
